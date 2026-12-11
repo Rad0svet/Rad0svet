@@ -1,1 +1,1 @@
-![Snake animation](https://raw.githubusercontent.com/1234567gtq/1234567gtq/output/github-contribution-grid-snake-dark.svg)
+![Snake animation](https://raw.githubusercontent.com/Rad0svet/Rad0svet/output/github-contribution-grid-snake-dark.svg)
